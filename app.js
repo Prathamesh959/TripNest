@@ -77,10 +77,15 @@ app.use((req, res, next) => {
   next();
 })
 
+app.get("/", (req, res) => {
+  res.redirect("/listings");
+});
 
 app.use("/listings", listingRouter);
 app.use("/listings/:id/reviews", reviewRouter)
 app.use("/", userRouter);
+
+
 
 app.use((req, res, next) => {
   next(new ExpressError(404, "Page Not Found"));
@@ -89,7 +94,6 @@ app.use((req, res, next) => {
 app.use((err, req, res, next) => {
   let { statusCode = 500, message = "Something Went Wrong!!" } = err;
   res.status(statusCode).render("error.ejs", { message });
-  // res.status(statusCode).send(message);
 
 })
 
