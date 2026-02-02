@@ -1,0 +1,180 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-weight: 400;
+    color: #111;
+}
+
+h1 {
+  color: #000 !important;
+  font-weight: 800;
+}
+
+.container{
+    flex: 1;
+}
+
+/*Navbar*/
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass{
+    color: #fe424d;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color: #222222 !important;
+}
+
+.f-info-links a{
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+
+.f-info-links,.f-info-socials,.f-info-brand{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i{
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+}
+
+/*Cards*/
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body{
+    padding: 0 !important;
+}
+
+.card-text{
+    font-weight: 400 !important;
+}
+
+.listing-link{
+    text-decoration: none;
+}
+
+/*Card Effect*/
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+
+}
+
+/*New page*/
+.form-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/*Show page*/
+/* .show-img{
+    width: 30vh;
+} */
+
+.btns{
+    display: flex;
+}
+
+.show-card{
+    padding-left:0;
+    padding-right: 0;
+}
+
+.listing-img {
+  width: 100%;
+  height: 350px;        
+  object-fit: cover;  
+  border-radius: 1rem;
+}
+
+
+.edit-preview {
+  max-width: 300px;
+  width: 100%;
+  height: auto;        
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+/* hero section */
+
+/* .hero-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  color: #717171;
+  margin-top: 0.4rem;
+} */
+
+.hero {
+  max-width: 720px;
+  margin: 2.5rem auto 2rem;
+}
+
+.hero-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.hero-accent {
+  color: #fe424d;            /* Airbnb red */
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: #6b6b6b;
+  margin-top: 0.6rem;
+}
+
+/* logo */
+
+.tripnest-logo {
+  font-size: 1.7rem;
+  letter-spacing: -0.02em;
+  margin-left: 2rem;
+}
+
+.tripnest-logo span {
+  color: #fe424d; /* your Airbnb red */
+}
