@@ -71,5 +71,3 @@ This project was built to gain hands-on experience with real-world full-stack de
 - Managing sessions securely in production
 
 ---
-
-cd TripNest
