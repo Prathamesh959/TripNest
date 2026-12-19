@@ -74,7 +74,26 @@ test("TripNest production client and API", async (t) => {
     }
   }
 
-  await guest.goto("/");
+  async function checkSkeleton(page, pattern, navigate, label) {
+    const gate = Promise.withResolvers();
+    const pause = async route => {
+      await gate.promise;
+      await route.fallback();
+    };
+    await page.route(pattern, pause);
+    try {
+      await navigate();
+      await page.getByRole("status").filter({ hasText: label }).waitFor({ state: "attached" });
+      assert.equal(await page.locator("main article").count(), 0);
+      assert.ok(await page.locator("main .motion-safe\\:animate-pulse").first().isVisible());
+      assert.ok(await page.evaluate(() => document.body.scrollWidth <= innerWidth));
+    } finally {
+      gate.resolve();
+      await page.unroute(pattern, pause);
+    }
+  }
+
+  await checkSkeleton(guest, "**/api/listings*", () => guest.goto("/"), "Loading listings");
   await guest.getByText("No listings available yet.").waitFor();
   await checkLayout(guest);
   const unknown = await guest.request.get("/api/unknown");
@@ -122,6 +141,13 @@ test("TripNest production client and API", async (t) => {
   await checkLayout(owner);
   await owner.locator("article a").click();
   await owner.locator(".leaflet-marker-icon").waitFor();
+  await owner.setViewportSize({ width: 1366, height: 768 });
+  const detailPhoto = owner.getByRole("img", { name: fields.title, exact: true });
+  assert.ok(await detailPhoto.evaluate(img => {
+    const frame = img.parentElement;
+    return getComputedStyle(img).objectFit === "contain" &&
+      img.clientWidth === frame.clientWidth && img.clientHeight === frame.clientHeight;
+  }));
   await checkLayout(owner);
   const path = new URL(owner.url()).pathname;
   const api = "/api" + path;
@@ -157,7 +183,7 @@ test("TripNest production client and API", async (t) => {
   await owner.getByText("Listing Edited!").waitFor();
   assert.equal(uploads, 2);
 
-  await guest.goto(path);
+  await checkSkeleton(guest, "**" + api, () => guest.goto(path), "Loading listing");
   await guest.getByText("About this space").waitFor();
   assert.equal(await guest.locator("textarea").count(), 0);
   assert.equal((await author.request.post("/api/signup", {
@@ -401,13 +427,15 @@ test("TripNest production client and API", async (t) => {
     await guest.goto("/listings");
     const input = guest.getByLabel("Search listings");
     await input.fill("Panaji");
-    await input.press("Enter");
+    await guest.setViewportSize({ width: 375, height: 820 });
+    await checkSkeleton(guest, "**/api/listings?*", () => input.press("Enter"), "Loading listings");
     await guest.getByText(/11 stays/).waitFor();
+    await guest.setViewportSize({ width: 1440, height: 820 });
     await checkCardPhoto(guest);
     await guest.getByLabel("Sort by").selectOption("price-asc");
     await guest.waitForURL(/sort=price-asc/);
     assert.equal(await guest.locator("article h2").first().innerText(), "Seaside 0");
-    await guest.getByLabel("Next page").click();
+    await checkSkeleton(guest, "**/api/listings?*", () => guest.getByLabel("Next page").click(), "Loading listings");
     await guest.waitForURL(/page=2/);
     assert.equal(await guest.locator("article").count(), 2);
     await guest.goBack();

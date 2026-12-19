@@ -1,0 +1,282 @@
+{
+  "Lagoon Window Studio": [
+    {
+      "rating": 5,
+      "comment": "Coffee by the window turned into an hour of watching boats cross the lagoon."
+    },
+    {
+      "rating": 4,
+      "comment": "The studio was easy to find from the water bus. Pack light for the stairs."
+    },
+    {
+      "rating": 5,
+      "comment": "We cooked with produce from the market and ate with the windows open."
+    }
+  ],
+  "Lake Edge Tent Camp": [
+    {
+      "rating": 4,
+      "comment": "The tent stayed dry through a night of rain."
+    },
+    {
+      "rating": 3,
+      "comment": "Beautiful lake, but the walk to the washrooms was dark. Bring a torch."
+    },
+    {
+      "rating": 5,
+      "comment": "The morning mist lifted just as we reached the far end of the lakeside path."
+    },
+    {
+      "rating": 4,
+      "comment": "The covered cooking area made breakfast easy, even in the drizzle."
+    }
+  ],
+  "Marari Sand House": [
+    {
+      "rating": 5,
+      "comment": "We could walk barefoot from the veranda to the sand in minutes."
+    },
+    {
+      "rating": 5,
+      "comment": "The outdoor shower was a welcome touch after swimming. My favourite spot was the hammock."
+    }
+  ],
+  "The Lochside Castle Suite": [
+    {
+      "rating": 4,
+      "comment": "The stone stairs are steep, though the view from the suite makes the climb worthwhile."
+    },
+    {
+      "rating": 5,
+      "comment": "The path to the jetty was almost empty at sunset. We saw two deer."
+    },
+    {
+      "rating": 4,
+      "comment": "A cosy room with thick curtains. The stone floor stays cold, so bring slippers."
+    }
+  ],
+  "Lantern Lane Guest Room": [
+    {
+      "rating": 5,
+      "comment": "The low table facing the street was perfect for sketching the shopfronts."
+    },
+    {
+      "rating": 4,
+      "comment": "Beautiful sliding screens. You can hear the tea shops opening in the morning."
+    }
+  ],
+  "Pine Ridge Lodge": [
+    {
+      "rating": 5,
+      "comment": "We spent a rainy afternoon reading in the window nook above the valley."
+    },
+    {
+      "rating": 5,
+      "comment": "The trail started a short walk from the lodge. We were back in time for lunch."
+    },
+    {
+      "rating": 4,
+      "comment": "The approach road is narrow. Arriving before dark helped."
+    },
+    {
+      "rating": 5,
+      "comment": "Hot tea on the deck after a long hike was the highlight of our weekend."
+    }
+  ],
+  "Sunshade Hostel": [
+    {
+      "rating": 4,
+      "comment": "My backpack fit in the locker and the promenade was an easy walk."
+    },
+    {
+      "rating": 3,
+      "comment": "Good value for a short stop. The bunks creaked when people came in late."
+    },
+    {
+      "rating": 4,
+      "comment": "Borrowing a bicycle made it easy to explore the old quarter before breakfast."
+    }
+  ],
+  "Blue Roof Snow Cabin": [
+    {
+      "rating": 5,
+      "comment": "The boot room dried our gear overnight. We headed straight out again after breakfast."
+    },
+    {
+      "rating": 5,
+      "comment": "We watched snow fall through the trees from the porch. The cabin warmed up quickly."
+    }
+  ],
+  "Palm Court Guesthouse": [
+    {
+      "rating": 4,
+      "comment": "The garden room was quiet except for the frogs after rain."
+    },
+    {
+      "rating": 5,
+      "comment": "Fresh papaya on the terrace and a swim before breakfast became our morning routine."
+    },
+    {
+      "rating": 4,
+      "comment": "Shady paths made the courtyard pleasant even at midday. Bring mosquito repellent."
+    },
+    {
+      "rating": 5,
+      "comment": "The pool was long enough to swim laps, and our room opened straight onto the garden."
+    }
+  ],
+  "Coconut Grove Farmstay": [
+    {
+      "rating": 5,
+      "comment": "Our host showed us how to pick coconuts and grate them for lunch."
+    },
+    {
+      "rating": 5,
+      "comment": "On the canal walk we spotted a bright blue kingfisher just above the water."
+    },
+    {
+      "rating": 4,
+      "comment": "The farm lunch was excellent. The roosters made sure we started early."
+    }
+  ],
+  "Marina Skyline Apartment": [
+    {
+      "rating": 4,
+      "comment": "The balcony caught the morning sun. There was some road noise at night."
+    },
+    {
+      "rating": 5,
+      "comment": "We used the kitchen every day and walked along the marina after dinner."
+    }
+  ],
+  "Glacier Lake Bunkhouse": [
+    {
+      "rating": 4,
+      "comment": "The drying racks had space for all our wet gear."
+    },
+    {
+      "rating": 3,
+      "comment": "The shared kitchen got crowded around dinner. Cooking a little earlier worked better."
+    },
+    {
+      "rating": 5,
+      "comment": "A handy base for hiking. The staff helped us plan a shorter route after the weather changed."
+    }
+  ],
+  "Apple Orchard Farmhouse": [
+    {
+      "rating": 5,
+      "comment": "We came during harvest and tried three apple varieties right off the trees."
+    },
+    {
+      "rating": 4,
+      "comment": "The steps between the orchard terraces were slippery after rain."
+    },
+    {
+      "rating": 5,
+      "comment": "The porch looked straight over the orchard. We ate breakfast there every day."
+    },
+    {
+      "rating": 4,
+      "comment": "A quiet farmhouse with a chilly evening breeze. The extra blankets came in handy."
+    }
+  ],
+  "Island Blue Guest Room": [
+    {
+      "rating": 5,
+      "comment": "Our host pointed us to a sheltered cove where we could paddle before lunch."
+    },
+    {
+      "rating": 4,
+      "comment": "The room was simple and clean. We spent most of our time at the shaded table outside."
+    }
+  ],
+  "The Castle Garden Wing": [
+    {
+      "rating": 4,
+      "comment": "The walk up to the castle is steep, but the courtyard stays cool."
+    },
+    {
+      "rating": 5,
+      "comment": "We followed the garden path just before sunset and watched the lake change colour."
+    },
+    {
+      "rating": 5,
+      "comment": "The stone arches framed the garden beautifully. The terrace was quiet even on Saturday."
+    }
+  ],
+  "Deodar Forest Camp": [
+    {
+      "rating": 4,
+      "comment": "The lantern lasted all evening and the tent was already set up when we arrived."
+    },
+    {
+      "rating": 3,
+      "comment": "The sleeping mats were thin for a side sleeper. I would bring an extra layer."
+    },
+    {
+      "rating": 5,
+      "comment": "We took the short trail to the river lookout just after sunrise."
+    },
+    {
+      "rating": 4,
+      "comment": "Tea around the breakfast table was a lovely way to meet the other campers."
+    }
+  ],
+  "Aurora Forest Dome": [
+    {
+      "rating": 5,
+      "comment": "We could see stars through the skylight from bed. The dome stayed warm all night."
+    },
+    {
+      "rating": 5,
+      "comment": "The raised path made it easy to reach the dome in deep snow."
+    }
+  ],
+  "Courtyard Pool Guesthouse": [
+    {
+      "rating": 4,
+      "comment": "The courtyard was lively at breakfast. Our room at the back was quieter."
+    },
+    {
+      "rating": 5,
+      "comment": "The pool was a welcome break after walking around Candolim in the heat."
+    },
+    {
+      "rating": 4,
+      "comment": "Plenty of cafes nearby. We left the car parked for the whole weekend."
+    }
+  ],
+  "Cedar Peak Cabin": [
+    {
+      "rating": 5,
+      "comment": "The fireplace and mountain view made it hard to leave the cabin each morning."
+    },
+    {
+      "rating": 5,
+      "comment": "We had breakfast on the porch and reached the trailhead before the crowds."
+    },
+    {
+      "rating": 4,
+      "comment": "The kitchen was well stocked, though the nearest grocery shop was a drive away."
+    },
+    {
+      "rating": 5,
+      "comment": "The cabin had a clear view of the peaks from the front steps."
+    }
+  ],
+  "Coral Sands Beach Villa": [
+    {
+      "rating": 5,
+      "comment": "We walked straight from the veranda into the lagoon before breakfast."
+    },
+    {
+      "rating": 4,
+      "comment": "The deck chairs were comfortable. A little more shade in the afternoon would help."
+    },
+    {
+      "rating": 5,
+      "comment": "The best part was sitting under the thatched roof listening to the waves at night."
+    }
+  ]
+}

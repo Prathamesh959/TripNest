@@ -51,17 +51,17 @@ export function Component() {
         <title>{`${title} | TripNest`}</title>
         {!session && <FormError>We couldn’t check your login status. <a className="underline" href={path}>Try again</a></FormError>}
         <h1 className="mb-2 text-3xl font-bold tracking-tight md:text-[2rem]">{title}</h1>
-        <div className="mb-8 flex flex-wrap gap-4 text-sm font-medium">
-          <a href="#reviews" className="flex items-center gap-1 underline">
+        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-medium">
+          <a href="#reviews" className="flex items-center gap-1 transition-colors hover:text-primary-hover">
             <Star size={16} fill="currentColor" aria-hidden="true" />{summary}
           </a>
-          <a href="#location" className="flex items-center gap-1 underline">
+          <a href="#location" className="flex items-center gap-1 transition-colors hover:text-primary-hover">
             <MapPin size={16} aria-hidden="true" />{place}
           </a>
           <WishlistButton listing={listing} inline />
         </div>
-        <div className="grid h-[42vh] max-h-[550px] min-h-64 place-items-center overflow-hidden rounded-image bg-footer md:h-[60vh] md:min-h-[400px]">
-          <ListingPhoto listing={listing} eager />
+        <div className="listing-hero relative isolate grid grid-cols-1 grid-rows-1 place-items-center bg-footer">
+          <ListingPhoto listing={listing} eager showFull />
         </div>
         <div className="grid grid-cols-1 gap-8 border-b border-divider py-10 lg:grid-cols-[minmax(0,3fr)_minmax(22rem,2fr)] lg:gap-16">
           <div>

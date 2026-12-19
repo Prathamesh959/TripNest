@@ -1,0 +1,362 @@
+[
+  {
+    "title": "Lagoon Window Studio",
+    "location": "Venice",
+    "country": "Italy",
+    "price": 8700,
+    "category": "iconic-cities",
+    "description": "Watch the first boats cross the lagoon from a bright studio near the waterfront. The small kitchen has room for a market breakfast before you set out on foot.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1533619239233-6280475a633a?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.334,
+        45.431
+      ]
+    }
+  },
+  {
+    "title": "Lake Edge Tent Camp",
+    "location": "Nainital, Uttarakhand",
+    "country": "India",
+    "price": 1600,
+    "category": "camping",
+    "description": "Wake up beside the water in a furnished tent with a covered cooking spot. Follow the lakeside path before breakfast or spend the evening by the fire pit.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1602391833977-358a52198938?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.463,
+        29.39
+      ]
+    }
+  },
+  {
+    "title": "Marari Sand House",
+    "location": "Mararikulam, Kerala",
+    "country": "India",
+    "price": 4200,
+    "category": "beachfront",
+    "description": "A shaded veranda opens onto a short sandy path to the Arabian Sea. Rinse off after a swim in the courtyard shower and settle into a hammock.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1622396481328-9b1b78cdd9fd?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.297,
+        9.601
+      ]
+    }
+  },
+  {
+    "title": "The Lochside Castle Suite",
+    "location": "Inverness",
+    "country": "United Kingdom",
+    "price": 11900,
+    "category": "castles",
+    "description": "A stone staircase leads to a quiet suite in the west wing of a small Scottish castle. Take the woodland path down to the private jetty at dusk.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -4.225,
+        57.477
+      ]
+    }
+  },
+  {
+    "title": "Lantern Lane Guest Room",
+    "location": "Kyoto",
+    "country": "Japan",
+    "price": 4900,
+    "category": "rooms",
+    "description": "A simple upstairs room on a lane lined with tea shops. Sliding screens separate the sleeping area from a low table overlooking the street.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        135.775,
+        35.005
+      ]
+    }
+  },
+  {
+    "title": "Pine Ridge Lodge",
+    "location": "Manali, Himachal Pradesh",
+    "country": "India",
+    "price": 3900,
+    "category": "mountains",
+    "description": "A timber lodge above the valley with a sunny reading nook. Pack a picnic for the nearby pine trails and return for tea on the deck.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.189,
+        32.243
+      ]
+    }
+  },
+  {
+    "title": "Sunshade Hostel",
+    "location": "Puducherry",
+    "country": "India",
+    "price": 850,
+    "category": "budget",
+    "description": "A low-cost bunk near the promenade with a personal locker and a shared kitchen. Borrow a bicycle for a ride through the old French quarter.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1488462237308-ecaa28b729d7?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        79.831,
+        11.933
+      ]
+    }
+  },
+  {
+    "title": "Blue Roof Snow Cabin",
+    "location": "Tromsø",
+    "country": "Norway",
+    "price": 9800,
+    "category": "arctic",
+    "description": "A warm cabin on the edge of a snowy forest. Leave your boots in the drying room and look for the northern lights from the sheltered porch.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1470165301023-58dab8118cc9?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        18.955,
+        69.649
+      ]
+    }
+  },
+  {
+    "title": "Palm Court Guesthouse",
+    "location": "Ubud, Bali",
+    "country": "Indonesia",
+    "price": 5200,
+    "category": "guesthouses",
+    "description": "Garden paths connect the guest rooms to a long shared pool. Start the morning with fruit on the terrace before exploring the nearby craft markets.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        115.263,
+        -8.507
+      ]
+    }
+  },
+  {
+    "title": "Coconut Grove Farmstay",
+    "location": "Kumarakom, Kerala",
+    "country": "India",
+    "price": 3400,
+    "category": "farms",
+    "description": "Stay beside a narrow backwater canal on a family coconut farm. Walk the palm groves with your host and help gather ingredients for a Kerala lunch.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        76.431,
+        9.617
+      ]
+    }
+  },
+  {
+    "title": "Marina Skyline Apartment",
+    "location": "Dubai",
+    "country": "United Arab Emirates",
+    "price": 9400,
+    "category": "iconic-cities",
+    "description": "A light-filled apartment above the marina with a compact kitchen and a balcony for sunrise coffee. The waterfront promenade is a short walk away.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        55.14,
+        25.08
+      ]
+    }
+  },
+  {
+    "title": "Glacier Lake Bunkhouse",
+    "location": "Dobbiaco",
+    "country": "Italy",
+    "price": 2100,
+    "category": "budget",
+    "description": "A shared bunk room for walkers exploring the Dolomites. Dry your gear in the boot room and use the communal kitchen to pack a trail lunch.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        12.223,
+        46.735
+      ]
+    }
+  },
+  {
+    "title": "Apple Orchard Farmhouse",
+    "location": "Kotgarh, Himachal Pradesh",
+    "country": "India",
+    "price": 3600,
+    "category": "farms",
+    "description": "A hillside farmhouse with a deep wooden porch looking over apple trees. Join the harvest in season or take a quiet walk between the terraces.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1618140052121-39fc6db33972?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        77.48,
+        31.32
+      ]
+    }
+  },
+  {
+    "title": "Island Blue Guest Room",
+    "location": "Havelock Island, Andaman and Nicobar Islands",
+    "country": "India",
+    "price": 3100,
+    "category": "rooms",
+    "description": "A private room in a small island home with a shaded outdoor table. The hosts can point you toward calm coves for a morning paddle.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1502784444187-359ac186c5bb?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        92.98,
+        12.03
+      ]
+    }
+  },
+  {
+    "title": "The Castle Garden Wing",
+    "location": "Udaipur, Rajasthan",
+    "country": "India",
+    "price": 7600,
+    "category": "castles",
+    "description": "Stay in a restored garden wing of a hilltop castle. A shaded walking path winds from the stone courtyard to a terrace overlooking the lake.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1586375300773-8384e3e4916f?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.68,
+        24.578
+      ]
+    }
+  },
+  {
+    "title": "Deodar Forest Camp",
+    "location": "Rishikesh, Uttarakhand",
+    "country": "India",
+    "price": 1800,
+    "category": "camping",
+    "description": "A canvas tent with sleeping mats and a lantern on a wooded hillside. Enjoy a shared outdoor breakfast and a short hike to a river lookout.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        78.32,
+        30.12
+      ]
+    }
+  },
+  {
+    "title": "Aurora Forest Dome",
+    "location": "Rovaniemi",
+    "country": "Finland",
+    "price": 12400,
+    "category": "arctic",
+    "description": "A heated dome among the trees near the Arctic Circle. A raised walkway leads to the entrance and a skylight frames the long winter nights.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1521401830884-6c03c1c87ebb?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        25.729,
+        66.504
+      ]
+    }
+  },
+  {
+    "title": "Courtyard Pool Guesthouse",
+    "location": "Candolim, Goa",
+    "country": "India",
+    "price": 4600,
+    "category": "guesthouses",
+    "description": "Rooms with sloping roofs surround a shared pool and breakfast courtyard. Walk to the village cafes or ask for a quiet spot to watch the sunset.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.762,
+        15.515
+      ]
+    }
+  },
+  {
+    "title": "Cedar Peak Cabin",
+    "location": "Banff, Alberta",
+    "country": "Canada",
+    "price": 7900,
+    "category": "mountains",
+    "description": "A snug log cabin with a mountain backdrop and a stone fireplace. Hikers can start early from the nearby trailhead and unwind on the porch.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1587381420270-3e1a5b9e6904?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -115.57,
+        51.178
+      ]
+    }
+  },
+  {
+    "title": "Coral Sands Beach Villa",
+    "location": "Maafushi",
+    "country": "Maldives",
+    "price": 10800,
+    "category": "beachfront",
+    "description": "Step from a thatched veranda onto white sand beside a shallow lagoon. A pair of deck chairs faces the water for long afternoons by the sea.\n\nThis TripNest showcase features a fictional stay and fictional guest feedback. No real reservation is made.",
+    "image": {
+      "url": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1000&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        73.49,
+        3.942
+      ]
+    }
+  }
+]

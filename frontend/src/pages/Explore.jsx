@@ -2,22 +2,31 @@
 import { useLoaderData, useSearchParams, useNavigation, Link } from "react-router";
 import { SearchX } from "lucide-react";
 import Layout from "../components/Layout";
-import ListingCard from "../components/listings/ListingCard";
+import ListingCard, { ListingSkeleton } from "../components/listings/ListingCard";
 import { Categories, Filters, Pagination, SearchBar, SortControls } from "../components/listings/SearchControls";
 import { useSession } from "../auth/Auth";
 import { FormError } from "../components/Feedback";
 
 export default function Explore() {
+  const data = useLoaderData();
+  return <ExploreView data={data} />;
+}
+
+export function ExploreView({ data }) {
   const session = useSession();
-  const { listings, total, averagePrice, page, totalPages, error } = useLoaderData();
-  const [params, setParams] = useSearchParams();
+  const [currentParams, setParams] = useSearchParams();
   const navigation = useNavigation();
+  const pending = navigation.state === "loading" && /^\/listings\/?$/i.test(navigation.location.pathname);
+  const loading = !data || pending;
+  const params = pending ? new URLSearchParams(navigation.location.search) : currentParams;
+  const { listings, total, averagePrice, page, totalPages, error } = loading ? {} : data;
   const query = params.get("q") || "";
   const category = params.get("category") || "";
   const sort = params.get("sort") || "";
   const filtered = Boolean(query || category || params.get("minPrice") || params.get("maxPrice") || sort);
   const [showFilters, setShowFilters] = useState(null);
   const open = showFilters ?? (filtered && window.matchMedia("(min-width: 1024px)").matches);
+  const square = open || filtered;
 
   function update(changes) {
     const next = new URLSearchParams(params);
@@ -32,14 +41,16 @@ export default function Explore() {
   }
 
   return (
-    <Layout search={<SearchBar query={query} update={update} />}>
-      <Categories category={category} sort={sort} update={update} />
-      <section className={`page-container py-9 md:py-12 ${open ? "mx-auto max-w-[1600px]" : ""}`} aria-label="Listings" aria-busy={navigation.state === "loading"}>
+    <Layout search={data ? <SearchBar query={query} update={update} /> :
+      <div aria-hidden="true" className="order-last h-[50px] w-full rounded-full bg-footer motion-safe:animate-pulse lg:order-none lg:max-w-md" />}>
+      {loading && <span role="status" className="sr-only">Loading listings</span>}
+      <div inert={!data}><Categories category={category} sort={sort} update={update} /></div>
+      <section className={`page-container py-9 md:py-12 ${open ? "mx-auto max-w-[1600px]" : ""}`} aria-label="Listings" aria-busy={loading}>
         <div className="mb-8 flex flex-wrap items-center justify-between gap-5">
           {filtered ? (
             <div className="min-w-0">
               <h1 className="text-2xl font-bold tracking-tight wrap-anywhere md:text-3xl">
-                {error ? "Search results" : total + (total === 1 ? " stay" : " stays")}
+                {loading || error ? "Search results" : total + (total === 1 ? " stay" : " stays")}
                 {query && <> for “{query}”</>}
               </h1>
               {!open && <Link className="text-sm font-semibold underline" to="/listings">Clear all</Link>}
@@ -54,9 +65,11 @@ export default function Explore() {
               </p>
             </div>
           )}
-          <SortControls sort={sort} update={update} open={open} toggle={() => setShowFilters(!open)} filtered={filtered} />
+          <div inert={!data}>
+            <SortControls sort={sort} update={update} open={open} toggle={() => setShowFilters(!open)} filtered={filtered} />
+          </div>
         </div>
-        {(!session || error) && (
+        {!loading && (!session || error) && (
           <FormError>
             {error || "We couldn’t check your login status."}{" "}
             <a href={window.location.href} className="font-semibold text-dark underline">Try again</a>{" "}
@@ -64,7 +77,7 @@ export default function Explore() {
           </FormError>
         )}
         <div className={open ? "grid items-start gap-6 lg:grid-cols-[16rem_minmax(0,1fr)]" : ""}>
-          <aside id="filters" hidden={!open} className="rounded-xl border border-divider p-4 lg:sticky lg:top-28">
+          <aside id="filters" hidden={!open} inert={!data} className="rounded-xl border border-divider p-4 lg:sticky lg:top-28">
             {open && <Filters key={params.toString()} params={params} update={update} averagePrice={averagePrice} />}
           </aside>
           <div className="min-w-0">
@@ -82,11 +95,13 @@ export default function Explore() {
                 ) : <p>No listings available yet.</p>}
               </div>
             )}
-            {listings?.length > 0 && (
+            {(loading || listings?.length > 0) && (
               <>
                 <div className={open ? "grid gap-5 sm:grid-cols-2 xl:grid-cols-3" : "listing-grid"}>
-                  {listings.map((listing, index) => (
-                    <ListingCard key={listing._id} listing={listing} eager={index < 3} square={open || filtered} />
+                  {loading ? Array.from({ length: 9 }, (_, index) => (
+                    <ListingSkeleton key={index} square={square} />
+                  )) : listings.map((listing, index) => (
+                    <ListingCard key={listing._id} listing={listing} eager={index < 3} square={square} />
                   ))}
                 </div>
                 <Pagination page={page} totalPages={totalPages} update={update} />

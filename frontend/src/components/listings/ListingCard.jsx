@@ -5,6 +5,21 @@ import categories from "../../../../shared/listingCategories.json";
 
 const priceFormat = new Intl.NumberFormat("en-IN");
 
+export function ListingSkeleton({ square }) {
+  return (
+    <div aria-hidden="true" className="min-w-0 motion-safe:animate-pulse">
+      <div className={`mb-3 rounded-image bg-divider ${square ? "aspect-square" : "h-80"}`} />
+      <div className="flex h-6 items-center justify-between">
+        <div className="h-4 w-3/5 rounded bg-divider" />
+        <div className="h-4 w-10 rounded bg-divider" />
+      </div>
+      <div className="mt-1 h-3 w-2/5 rounded bg-divider" />
+      <div className="mt-2 h-3 w-1/4 rounded bg-divider" />
+      <div className="mt-4 h-4 w-1/3 rounded bg-divider" />
+    </div>
+  );
+}
+
 export default function ListingCard({ listing, eager, square }) {
   const { _id, title, location, country, price, rating, category } = listing;
 
