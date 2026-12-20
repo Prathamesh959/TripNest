@@ -25,10 +25,13 @@ export function useAccountAction(action) {
   const [pending, setPending] = useState(false);
   const [error, setError] = useState("");
 
-  async function submit(event) {
+  function submit(event) {
     event.preventDefault();
+    return run(Object.fromEntries(new FormData(event.currentTarget)));
+  }
+
+  async function run(values) {
     if (pending) return;
-    const values = Object.fromEntries(new FormData(event.currentTarget));
     setPending(true);
     setError("");
     try {
@@ -45,5 +48,5 @@ export function useAccountAction(action) {
     setPending(false);
   }
 
-  return { submit, pending, error };
+  return { submit, run, pending, error };
 }

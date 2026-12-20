@@ -108,6 +108,21 @@ test("TripNest production client and API", async (t) => {
 
   await owner.goto("/signup");
   await owner.locator("#username").waitFor();
+  assert.equal(await owner.getByRole("button", { name: "Log in as demo guest" }).count(), 0);
+  await t.test("One-click demo login uses the capital-D account and restores the requested page", async () => {
+    const visitor = await openPage();
+    const user = require("../models/user");
+    await user.register(new user({ username: "Demo", email: "demo@gmail.com" }), "demo@123");
+    await visitor.goto("/profile");
+    const demo = visitor.getByRole("region", { name: "Demo account" });
+    await demo.getByText("Demo", { exact: true }).waitFor();
+    await demo.getByText("demo@123", { exact: true }).waitFor();
+    await checkLayout(visitor);
+    await demo.getByRole("button", { name: "Log in as demo guest" }).click();
+    await visitor.waitForURL("**/profile");
+    await visitor.locator("aside").getByText("Demo", { exact: true }).waitFor();
+    await visitor.close();
+  });
   await checkLayout(owner);
   for (const [name, value] of Object.entries(credentials)) await owner.fill("#" + name, value);
   await submit();

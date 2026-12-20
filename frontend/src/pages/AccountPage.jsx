@@ -27,9 +27,33 @@ function Field({ name, label, placeholder, icon: Icon, autoComplete }) {
   );
 }
 
+// Public credentials for the shared portfolio account. Passport uses the case-sensitive username.
+const demoAccount = { username: "Demo", password: "demo@123" };
+
+function DemoLogin({ pending, onLogin }) {
+  return (
+    <section aria-label="Demo account" className="mt-5 rounded-xl border border-red-100 bg-red-50/60 p-4 text-sm">
+      <h2 className="font-bold">Try TripNest without signing up</h2>
+      <p className="mt-1 text-xs text-secondary">Shared account. Avoid entering personal details.</p>
+      <dl className="my-3 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
+        <dt className="text-secondary">Username</dt>
+        <dd className="font-medium">{demoAccount.username}</dd>
+        <dt className="text-secondary">Password</dt>
+        <dd className="font-mono">{demoAccount.password}</dd>
+        <dt className="text-secondary">Email</dt>
+        <dd>demo@gmail.com</dd>
+      </dl>
+      <button type="button" disabled={pending} onClick={() => onLogin(demoAccount)}
+        className="flex min-h-11 w-full cursor-pointer items-center justify-center gap-2 rounded-lg border border-primary-hover bg-white font-semibold text-primary-hover transition-colors hover:bg-primary-hover hover:text-white disabled:cursor-wait disabled:opacity-70">
+        Log in as demo guest <ArrowRight size={16} aria-hidden="true" />
+      </button>
+    </section>
+  );
+}
+
 export default function AccountPage({ signup = false }) {
   const session = useSession();
-  const { submit, pending, error } = useAccountAction(signup ? "signup" : "login");
+  const { submit, run, pending, error } = useAccountAction(signup ? "signup" : "login");
   const label = signup ? "Create Account" : "Login";
   const message = error || session?.error?.[0];
 
@@ -61,7 +85,8 @@ export default function AccountPage({ signup = false }) {
               <ArrowRight size={18} aria-hidden="true" />
             </button>
           </form>
-          <p className="mt-7 text-center text-sm text-secondary">
+          {!signup && <DemoLogin pending={pending} onLogin={run} />}
+          <p className="mt-5 text-center text-sm text-secondary">
             {signup ? "Already have an account?" : "Don’t have an account?"}{" "}
             <a className="font-semibold text-primary underline-offset-4 hover:underline" href={signup ? "/login" : "/signup"}>
               {signup ? "Login" : "Sign Up"}
